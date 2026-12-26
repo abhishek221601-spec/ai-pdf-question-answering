@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env*
+!.env.example
+*.log
+*.pdf
+!public/sample.pdf
+.DS_Store
